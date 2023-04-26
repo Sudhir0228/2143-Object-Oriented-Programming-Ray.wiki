@@ -2,7 +2,7 @@
 Here I will define various OOP topics and concepts.
 
 ## Some of the topics explained here:
-* Abstraction
+* [Abstraction](https://github.com/Sudhir0228/2143-Object-Oriented-Programming-Ray/wiki/Abstraction)
 * Attributes / Properties
 * Class
 * Class Variable
