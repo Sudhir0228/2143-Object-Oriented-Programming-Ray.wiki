@@ -1,0 +1,1 @@
+Abstraction is one of the key concepts in object-oriented programming (OOP). It refers to the process of hiding implementation details while exposing only the relevant information to the user.
