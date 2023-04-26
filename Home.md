@@ -8,7 +8,7 @@ Here I will define various OOP topics and concepts.
 * [Class Variable](https://github.com/Sudhir0228/2143-Object-Oriented-Programming-Ray/wiki/Class-Variable)
 * [Composition](https://github.com/Sudhir0228/2143-Object-Oriented-Programming-Ray/wiki/Composition)
 * [Constructor](https://github.com/Sudhir0228/2143-Object-Oriented-Programming-Ray/wiki/Constructor)
-* Encapsulation
+* [Encapsulation](https://github.com/Sudhir0228/2143-Object-Oriented-Programming-Ray/wiki/Encapsulation)
 * Friends
 * Inheritance
 * Instance Variable
