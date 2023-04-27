@@ -1,1 +1,1 @@
-Object
+Object is an instance of a class that uses memory and has a state.
