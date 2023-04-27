@@ -1,1 +1,1 @@
-Polymorphism 
+Polymorphism simply means more than one form. That is, the same entity (function or operator) behaves differently in different scenarios. 
