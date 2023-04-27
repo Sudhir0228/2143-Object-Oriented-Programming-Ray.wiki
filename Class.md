@@ -17,3 +17,4 @@ class Rectangle {
         }
 };
 ```
+In this example, Rectangle is a class with private members width and height. The class also has a constructor takes two arguments to initialize the width and height of the rectangle.
