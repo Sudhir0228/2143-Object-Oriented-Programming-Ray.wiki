@@ -18,3 +18,11 @@ public:
 };
 ```
 In this example, class Fighter inherits from both class Weapon and class Character.
+
+            Character      Weapon
+               |             |
+                \           /
+                 \        /
+                  \     /
+                   \  /
+                  Fighter
