@@ -3,3 +3,17 @@ A class is a template definition of the methods and variables in a particular ki
 * A class can have subclasses that can inherit all or some of the characteristics of the class. In relation to each subclass, the class becomes the superclass.
 * Subclasses can also define their own methods and variables that are not part of their superclass.
 * The structure of a class and its subclasses is called the class hierarchy.
+
+Example:
+
+``` c++
+class Rectangle {
+    private:
+        int width, height;
+    public:
+        Rectangle(int w, int h) {
+            width = w;
+            height = h;
+        }
+};
+```
