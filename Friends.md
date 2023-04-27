@@ -17,3 +17,4 @@ public:
      void StealMana(Wizard &wizard) {wizard.mana_ -= 10;}
 };
 ```
+Here class Wizard has class Rogue as its friend so it can access its private member mana_.
