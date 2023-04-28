@@ -3,6 +3,19 @@ Polymorphism simply means more than one form. That is, the same entity (function
 **Static Polymorphism**: Static Polymorphism is the case of where two functions have the same name but different parameters. This is usually done by overloading functions. Static Polymorphism is also known as Compile Time Polymorphism.
 
 ### Example:
+```c++
+class Calculator {
+public:
+    int add(int x, int y) {
+        return x + y;
+    }
+
+    double add(double x, double y) {
+        return x + y;
+    }
+};
+```
+Here, function add will behave differently according to the values passed to it.
 
 
 
