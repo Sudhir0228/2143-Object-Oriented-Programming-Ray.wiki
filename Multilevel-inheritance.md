@@ -23,12 +23,3 @@ private:
 };
 ```
 In this example, class Sorcerer inherits from both Mage and Character class.
-    Character
-        |
-        |
-        |
-       Mage
-        |
-        |
-        |
-    Sorcerer
