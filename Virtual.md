@@ -3,7 +3,7 @@ Virtual is a keyword used to define a method in a base class that can be overrid
 Copy code
 class Shape {
 public:
-    virtual void draw() {
+    virtual void draw() { 
         // default implementation
     }
 };
@@ -15,3 +15,4 @@ public:
     }
 };
 ```
+In this example, the Shape class has a virtual method draw() that can be overridden by derived classes. The Circle class is a derived class of Shape, and provides its own implementation of the draw() method.
