@@ -18,6 +18,7 @@ public:
 };
 ```
 In this example, class Weapon is inherited by both class Bow and class Sword.
+
           Weapon
             / \
            /   \
