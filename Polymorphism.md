@@ -19,6 +19,22 @@ Here, function add will behave differently according to the values passed to it.
 
 
 
-**Dynamic Polymorphism**: Dynamic Polymorphism is this when functions are defined using the keyword virtual. Dynamic Polymorphism is also known as Runtime Polymorphism.
+**Dynamic Polymorphism**: Dynamic Polymorphism is this when functions are defined using the keyword virtual. Dynamic Polymorphism is also known as Runtime Polymorphism. This can be done by using virtual functions.
 
 ### Example:
+```c++
+class Shape {
+public:
+    virtual void draw() { 
+        // default implementation
+    }
+};
+
+class Circle : public Shape {
+public:
+    void draw() override {
+        // implementation specific to Circle
+    }
+};
+```
+In this example, function draw is being overridden in derived class.
