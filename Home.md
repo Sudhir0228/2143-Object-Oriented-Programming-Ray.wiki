@@ -22,3 +22,4 @@ Here I will define various OOP topics and concepts.
 * [Static](https://github.com/Sudhir0228/2143-Object-Oriented-Programming-Ray/wiki/Static)
 * [Virtual](https://github.com/Sudhir0228/2143-Object-Oriented-Programming-Ray/wiki/Virtual)
 * [Multilevel Inheritance](https://github.com/Sudhir0228/2143-Object-Oriented-Programming-Ray/wiki/Multilevel-inheritance)
+* [Hierarchical Inheritance](https://github.com/Sudhir0228/2143-Object-Oriented-Programming-Ray/wiki/Hierarchical-inheritance)
